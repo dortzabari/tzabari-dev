@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "Dor Tzabari",
-    "label": "Head of GTM — Building AI-Native GTM Systems",
+    "label": "GTM Lead — Building AI-Native GTM Systems",
     "email": "dor@tzabari.dev",
     "phone": "+972 508522445",
     "url": "https://tzabari.dev",
@@ -32,7 +32,7 @@
   "work": [
     {
       "name": "DriveU.auto",
-      "position": "Head of GTM",
+      "position": "GTM Lead",
       "startDate": "2020",
       "summary": "Provider of teleoperation and autonomy for vehicles, deployed across global autonomous fleets.",
       "highlights": [

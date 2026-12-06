@@ -1,6 +1,6 @@
 # Dor Tzabari
 
-> Head of GTM with 8+ years experience building go-to-market at early-stage startups — and builder of an AI-native outbound engine (n8n workflows, LLM enrichment, human-approval gates in Slack).
+> GTM Lead with 8+ years experience building go-to-market at early-stage startups — and builder of an AI-native outbound engine (n8n workflows, LLM enrichment, human-approval gates in Slack).
 
 ## About
 
@@ -14,7 +14,7 @@ Lately: built and run an AI-native outbound engine on his own BD pipeline — n8
 
 ## Experience
 
-### Head of GTM — DriveU.auto (2020–Present)
+### GTM Lead — DriveU.auto (2020–Present)
 Provider of teleoperation and autonomy for vehicles, deployed across global autonomous fleets.
 - Built and runs DriveU's AI outbound engine single-handedly — seven n8n workflows (120+ nodes) covering the full outbound chain: enrichment, ICP scoring, contact discovery, personalized outreach generation, Slack-native human approval and corrections
 - Built a live GTM dashboard on the engine's data — funnel, conversion, velocity, and per-unit-cost metrics
