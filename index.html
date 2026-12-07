@@ -453,12 +453,7 @@
     }
 
     .footer-quote {
-      font-size: 11px;
-      color: var(--muted);
-      font-weight: 300;
-      letter-spacing: 0.01em;
       line-height: 1.7;
-      margin-bottom: 20px;
     }
 
     .footer-quote-by {
@@ -470,8 +465,9 @@
       border-top: 1px solid var(--border);
       padding-top: 20px;
       display: flex;
-      align-items: center;
+      align-items: flex-end;
       justify-content: space-between;
+      gap: 24px;
     }
 
     .footer-text {
@@ -630,9 +626,8 @@
     </main>
 
     <footer>
-      <p class="footer-quote">"My name is Dor. I'm unemployed and I live with my parents."<span class="footer-quote-by">G. Costanza</span></p>
       <div class="footer-inner">
-        <span class="footer-text">Dor Tzabari</span>
+        <span class="footer-text footer-quote">"My name is Dor. I'm unemployed and I live with my parents."<span class="footer-quote-by">G. Costanza</span></span>
         <span class="footer-text" id="year"></span>
       </div>
     </footer>
