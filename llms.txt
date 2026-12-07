@@ -21,7 +21,7 @@ Provider of teleoperation and autonomy for vehicles, deployed across global auto
 - Built and runs DriveU's GTM agent single-handedly: eight n8n workflows (140+ nodes) covering the full outbound chain: enrichment, ICP scoring, contact discovery, personalized outreach generation, Slack-native human approval and corrections
 - Built a live GTM dashboard on the agent's data: funnel, conversion, velocity, and per-unit-cost metrics
 - Built the revenue org's data layer through comprehensive market research, before any automation: a proprietary 600+ organization account map of the total addressable market
-- DriveU's founding GTM hire: ran outbound and RevOps as a team of one; scaled a global pipeline to $5M+ ACV across US, EMEA, and APAC
+- DriveU's founding GTM hire: runs outbound and RevOps as a team of one; scaled a global pipeline to $5M+ ACV across US, EMEA, and APAC
 - Converted that pipeline into 10 paid POCs and 4 multi-year commercial agreements ($300K to $1.5M ACV each)
 - Cultivated C-level relationships at CES, MWC, Manifest
 
@@ -88,5 +88,4 @@ Tools: n8n, Claude Code, Codex, Cursor, OpenAI GPT / Claude models (selected per
 
 - [Home](https://tzabari.dev/)
 - [Case study: A GTM agent, built node by node](https://tzabari.dev/ai-outbound-engine.html)
-- [Blog](https://tzabari.dev/blog.html)
 - [Resume (JSON)](https://tzabari.dev/resume.json)
