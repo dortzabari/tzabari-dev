@@ -12,7 +12,7 @@ He co-founded a smart-city startup that became the Tel Aviv Municipality's sole-
 
 Former IDF Captain (Yahalom, Combat Engineering Unit for Special Operations).
 
-Lately: built and run a GTM agent on his own BD pipeline: n8n workflows built node by node, human-approval gates in Slack, a live metrics dashboard.
+Lately: working on a few ventures of his own, and running most of his work through agents he set up himself.
 
 ## Experience
 
