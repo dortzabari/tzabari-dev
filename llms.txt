@@ -42,12 +42,11 @@ Computer Science, The Open University of Israel
 
 ## Projects
 
-### Tuvia (co-founder, since April 2026)
-An operating system for retirement advisors in Israel. Turns hours of manual pension and insurance mapping into one structured client view. Co-founded with a practicing retirement advisor, who is also the first user.
-- Ingests clearinghouse (Masleka) exports across many institutions, parses and normalizes them into a single client view
-- Hebrew RTL advisor workspace for products, insurance, deposits and flagged anomalies, plus a board for organizing client cases
-- Ingest-to-workspace pipeline working end to end
-- Next: a classification and recommendation layer built on Claude
+### Tuvia (founder, since April 2026)
+A work system for pension advisors in Israel. It turns a senior advisor's know-how into software: an engine that reads a client's pension files, checks them the way an expert would, and shows the advisor what needs attention. Solo founder, built with a licensed pension advisor who is the design partner and first user.
+- An engine at the core: classification and expert checks that the advisor reviews and approves, so the advisor keeps the judgment
+- Reads clearinghouse (Masleka) exports from every institution and normalizes them into one picture of the client
+- Automatic flags for what needs attention, such as a missing beneficiary or a fee discount about to end
 
 ### GTM agent
 A GTM agent for a B2B startup: eight n8n workflows (140+ nodes) covering sourcing, enrichment, ICP scoring, contact discovery, personalized outreach generation, human approval, and metrics. Internal pilot under active iteration, deployed and live since April 2026.
