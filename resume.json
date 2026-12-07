@@ -133,14 +133,17 @@
       "keywords": ["GTM agent", "AI agents", "n8n", "OpenAI GPT", "Claude", "Slack API", "Google Sheets", "Google Drive", "Tavily", "workflow orchestration", "human-in-the-loop", "GTM engineering", "BD automation"]
     },
     {
-      "name": "OpenClaw: configured for BD work",
-      "description": "Non-standard use case design over OpenClaw, an open-source multi-channel agent runtime (openclaw.ai). Configured the platform for research and enrichment support in a team-of-one BD function.",
-      "url": "https://openclaw.ai",
+      "name": "Personal brain",
+      "description": "A personal AI setup, designed and built from scratch: every agent, on every model, works from the same memory and the same rules.",
       "highlights": [
-        "Recognized fit between an open-source runtime designed for chat and a single-person BD function that needed agentic support",
-        "Configured platform defaults to serve a BD use case the platform wasn't marketed for"
+        "The structure is the architecture: plain files in git, so any agent can pick up where another left off",
+        "Claude, Codex, Gemini and Grok models, through Claude Code, Codex, Grok Build and Antigravity",
+        "Plugged into the tools already in use: Attio, n8n, Google Workspace, Notion, ClickUp and Slack",
+        "OpenClaw and Grok Bot agents on self-managed servers, working around the clock",
+        "Career OS runs on top of it, managing a career like a sales pipeline",
+        "Human in the loop by design: agents propose, Dor approves"
       ],
-      "keywords": ["OpenClaw", "open-source", "agent runtime", "non-standard use case design", "BD workflows"]
+      "keywords": ["AI agents", "agent memory", "multi-model", "Claude Code", "Codex", "Gemini", "Grok", "OpenClaw", "git", "n8n", "Attio", "human-in-the-loop"]
     }
   ],
   "meta": {
