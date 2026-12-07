@@ -73,7 +73,7 @@ Tools: n8n, Claude Code, Codex, Cursor, OpenAI GPT / Claude models (selected per
 
 ## Contact
 
-- Email: dor@tzabari.dev
+- Email: dor.tzabari@gmail.com
 - Phone: +972 508522445
 - GitHub: https://github.com/dortzabari
 - X/Twitter: https://x.com/dortzabari1
