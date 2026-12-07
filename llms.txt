@@ -1,29 +1,29 @@
 # Dor Tzabari
 
-> GTM Lead with 8+ years experience building go-to-market at early-stage startups — and builder of an AI-native outbound engine (n8n workflows, LLM enrichment, human-approval gates in Slack).
+> GTM Lead with 9+ years building go-to-market at early-stage startups, and builder of a GTM agent (n8n workflows, LLM enrichment, human-approval gates in Slack).
 
 ## About
 
 Dor Tzabari builds at the intersection of AI and product. He is interested in how language models change the way software gets made, used, and understood.
 
-A GTM operator who builds from scratch. Over 8+ years he has taken products from early traction to enterprise adoption: qualified pipeline, paid POCs, and long-term commercial partnerships across the US, EMEA, and APAC.
+A GTM operator who builds from scratch. Over 9+ years he has taken products from early traction to enterprise adoption: qualified pipeline, paid POCs, and long-term commercial partnerships across the US, EMEA, and APAC.
 
-Former IDF Captain (Yahalom — Combat Engineering Unit for Special Operations).
+Former IDF Captain (Yahalom, Combat Engineering Unit for Special Operations).
 
-Lately: built and run an AI-native outbound engine on his own BD pipeline — n8n workflows built node by node, human-approval gates in Slack, a live metrics dashboard.
+Lately: built and run a GTM agent on his own BD pipeline: n8n workflows built node by node, human-approval gates in Slack, a live metrics dashboard.
 
 ## Experience
 
-### GTM Lead — DriveU.auto (2020–Present)
+### GTM Lead, DriveU.auto (2020 - Present)
 Provider of teleoperation and autonomy for vehicles, deployed across global autonomous fleets.
-- Built and runs DriveU's AI outbound engine single-handedly — seven n8n workflows (120+ nodes) covering the full outbound chain: enrichment, ICP scoring, contact discovery, personalized outreach generation, Slack-native human approval and corrections
-- Built a live GTM dashboard on the engine's data — funnel, conversion, velocity, and per-unit-cost metrics
-- Built the revenue org's data layer through comprehensive market research, before any automation — a proprietary 600+ organization account map of the total addressable market
-- DriveU's first GTM hire — founded and ran the entire outbound and RevOps function as a team of one; scaled a global pipeline to $5M+ ACV across US, EMEA, and APAC
-- Converted that pipeline into 10 paid POCs and 4 multi-year commercial agreements ($300K–$1.5M ACV each)
+- Built and runs DriveU's GTM agent single-handedly: eight n8n workflows (140+ nodes) covering the full outbound chain: enrichment, ICP scoring, contact discovery, personalized outreach generation, Slack-native human approval and corrections
+- Built a live GTM dashboard on the agent's data: funnel, conversion, velocity, and per-unit-cost metrics
+- Built the revenue org's data layer through comprehensive market research, before any automation: a proprietary 600+ organization account map of the total addressable market
+- DriveU's founding GTM hire: ran outbound and RevOps as a team of one; scaled a global pipeline to $5M+ ACV across US, EMEA, and APAC
+- Converted that pipeline into 10 paid POCs and 4 multi-year commercial agreements ($300K to $1.5M ACV each)
 - Cultivated C-level relationships at CES, MWC, Manifest
 
-### Co-Founder & CEO — Greener Israel (2017–2020)
+### Co-Founder & CEO, Greener Israel (2017 - 2020)
 Smart-waste / smart-city platform; sole distributor of Bigbelly in Israel; flagship deployment with Tel Aviv Municipality across the entire Rothschild Boulevard.
 - Full company buildout from founding through market entry (product, GTM, ops, legal)
 - Flagship deployment with Tel Aviv Municipality on Rothschild Boulevard
@@ -32,13 +32,13 @@ Smart-waste / smart-city platform; sole distributor of Bigbelly in Israel; flags
 
 ## Military
 
-Officer (Captain), Yahalom — IDF Combat Engineering Unit for Special Operations (2011–2016)
+Officer (Captain), Yahalom, IDF Combat Engineering Unit for Special Operations (2011 - 2016)
 - Commanded a team of 20 soldiers through complex, high-stakes operations
 - Founded and led a technological R&D unit
 
 ## Education
 
-Computer Science — The Open University of Israel
+Computer Science, The Open University of Israel
 
 ## Projects
 
@@ -49,17 +49,17 @@ An operating system for retirement advisors in Israel. Turns hours of manual pen
 - Ingest-to-workspace pipeline working end to end
 - Next: a classification and recommendation layer built on Claude
 
-### bdr-agent
-AI outbound engine for a B2B startup — seven n8n workflows (120+ nodes) covering sourcing, enrichment, ICP scoring, contact discovery, personalized outreach generation, human approval, and metrics. Internal pilot under active iteration, deployed and live since April 2026.
+### GTM agent
+A GTM agent for a B2B startup: eight n8n workflows (140+ nodes) covering sourcing, enrichment, ICP scoring, contact discovery, personalized outreach generation, human approval, and metrics. Internal pilot under active iteration, deployed and live since April 2026.
 Full case study: https://tzabari.dev/ai-outbound-engine.html
-- Fixed pipeline over autonomous agent — built the agent variant too and chose the pipeline, so every step is auditable
+- Fixed steps over a free-running agent: built the free-running variant too and chose fixed steps, so every step is auditable
 - LLM as a bounded component: deterministic guardrails, ICP-score safety net with audit trail, anti-hallucination source filtering
-- Slack human-approval gates + corrections loop with idempotent actions — staged human-in-the-loop rollout by design
-- Live GTM metrics feed and dashboard over the engine's own data
-- Cost instrumented per run (~$0.09 per enriched account) with per-task model routing (OpenAI GPT / Claude models, selected per task on cost/performance)
+- Slack human-approval gates + corrections loop with idempotent actions; staged human-in-the-loop rollout by design
+- Live GTM metrics feed and dashboard over the agent's own data
+- Cost instrumented per run (~$0.12 per enriched account) with per-task model routing (OpenAI GPT / Claude models, selected per task on cost/performance)
 - Built one node at a time to understand every piece
 
-### openclaw — configured for BD work
+### openclaw: configured for BD work
 Non-standard use case design over OpenClaw (https://openclaw.ai), an open-source multi-channel agent runtime. Configured the platform for research and enrichment support in a team-of-one BD function.
 - Recognized fit between an open-source runtime designed for chat and a single-person BD function that needed agentic support
 - Configured platform defaults to serve a BD use case the platform wasn't marketed for
@@ -82,6 +82,6 @@ Tools: n8n, Claude Code, Codex, Cursor, OpenAI GPT / Claude models (selected per
 ## Pages
 
 - [Home](https://tzabari.dev/)
-- [Case study: An AI outbound engine, built node by node](https://tzabari.dev/ai-outbound-engine.html)
+- [Case study: A GTM agent, built node by node](https://tzabari.dev/ai-outbound-engine.html)
 - [Blog](https://tzabari.dev/blog.html)
 - [Resume (JSON)](https://tzabari.dev/resume.json)

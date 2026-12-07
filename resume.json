@@ -2,11 +2,11 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
   "basics": {
     "name": "Dor Tzabari",
-    "label": "GTM Lead — Building AI-Native GTM Systems",
+    "label": "GTM Lead · Building AI-Native GTM Systems",
     "email": "dor@tzabari.dev",
     "phone": "+972 508522445",
     "url": "https://tzabari.dev",
-    "summary": "I built and run DriveU.auto's AI-native outbound engine — n8n workflows built node by node, direct REST API integrations, JavaScript in the logic nodes, human-approval gates in Slack, anti-hallucination guardrails, and a live metrics dashboard. It runs live today, at a known cost of about $0.09 per enriched account. What separates me from other builders: I've done the selling myself — 8+ years building go-to-market at early-stage startups; DriveU's first GTM hire, where I founded and ran the entire outbound and RevOps function as a team of one, with a $5M+ ACV global pipeline across US/EMEA/APAC, 10 paid POCs, and 4 multi-year B2B SaaS agreements I sourced and ran myself. The tools I build start from what makes a buyer reply — not from the technology. Previously co-founder & CEO of a smart-city startup and an IDF Yahalom Captain.",
+    "summary": "I built and run DriveU.auto's GTM agent: n8n workflows built node by node, direct REST API integrations, JavaScript in the logic nodes, human-approval gates in Slack, anti-hallucination guardrails, and a live metrics dashboard. It runs live today, at a known cost of about $0.12 per enriched account. What separates me from other builders: I've done the selling myself. 9+ years building go-to-market at early-stage startups; DriveU's founding GTM hire, where I ran outbound and RevOps as a team of one, with a $5M+ ACV global pipeline across US/EMEA/APAC, 10 paid POCs, and 4 multi-year B2B SaaS agreements I sourced and ran myself. The tools I build start from what makes a buyer reply, not from the technology. Previously co-founder & CEO of a smart-city startup and an IDF Yahalom Captain.",
     "location": {
       "city": "Tel Aviv",
       "country": "IL"
@@ -36,11 +36,11 @@
       "startDate": "2020",
       "summary": "Provider of teleoperation and autonomy for vehicles, deployed across global autonomous fleets.",
       "highlights": [
-        "Built and run DriveU's AI outbound engine single-handedly — no spec, no engineering support: seven n8n workflows (120+ nodes) covering the full outbound chain — webhook-triggered enrichment and ICP-scoring runs, contact discovery with scheduled daily enrichment, an outreach generator with per-contact approval previews, a Slack-native corrections loop, and a free-text router that enriches any account on demand from a chat message",
-        "Built a live GTM dashboard on the engine's data — a read-only metrics API computing funnel, conversion, velocity, and per-unit-cost metrics — live pipeline visibility for the revenue team",
-        "Built the revenue org's data layer through comprehensive market research, before any automation — a proprietary 600+ organization account map of the company's total addressable market that drove the entire pipeline and account strategy, and later the foundation the engine runs on",
-        "DriveU's first GTM hire — founded and ran the entire outbound and RevOps function as a team of one; scaled a global pipeline to $5M+ ACV at a 4x coverage ratio across US, EMEA, and APAC",
-        "Converted that pipeline into 10 paid POCs and 4 multi-year commercial agreements ($300K–$1.5M ACV each) — deals sourced and run across multi-month, multi-stakeholder cycles",
+        "Built and run DriveU's GTM agent single-handedly, with no spec and no engineering support: eight n8n workflows (140+ nodes) covering the full outbound chain: webhook-triggered enrichment and ICP-scoring runs, contact discovery with scheduled daily enrichment, an outreach generator with per-contact approval previews, a Slack-native corrections loop, and a free-text router that enriches any account on demand from a chat message",
+        "Built a live GTM dashboard on the agent's data: a read-only metrics API computing funnel, conversion, velocity, and per-unit-cost metrics, giving the revenue team live pipeline visibility",
+        "Built the revenue org's data layer through comprehensive market research, before any automation: a proprietary 600+ organization account map of the company's total addressable market that drove the entire pipeline and account strategy, and later the foundation the agent runs on",
+        "DriveU's founding GTM hire: ran outbound and RevOps as a team of one; scaled a global pipeline to $5M+ ACV at a 4x coverage ratio across US, EMEA, and APAC",
+        "Converted that pipeline into 10 paid POCs and 4 multi-year commercial agreements ($300K to $1.5M ACV each), deals sourced and run across multi-month, multi-stakeholder cycles",
         "Partnered with CEO, Product, and Engineering to translate enterprise requirements into technical scope and delivery plans for POCs",
         "Cultivated C-level relationships at global events (CES, MWC, Manifest) and established channel partnerships for platform integration and resale"
       ]
@@ -52,10 +52,10 @@
       "endDate": "2020",
       "summary": "Smart-waste / smart-city platform; sole distributor of Bigbelly in Israel; flagship deployment with Tel Aviv Municipality across the entire Rothschild Boulevard.",
       "highlights": [
-        "Owned full company buildout from founding through market entry — product roadmap, GTM strategy, operations, and legal",
+        "Owned full company buildout from founding through market entry: product roadmap, GTM strategy, operations, and legal",
         "Led business development and pilot negotiations, landing flagship deployment with Tel Aviv Municipality on Rothschild Boulevard",
         "Negotiated sole-source vendor designation with Tel Aviv Municipality, eliminating competitive tender requirements",
-        "Raised $100K in pre-seed funding — built pitch narrative, financial model, and investor pipeline from scratch"
+        "Raised $100K in pre-seed funding; built pitch narrative, financial model, and investor pipeline from scratch"
       ]
     }
   ],
@@ -63,18 +63,18 @@
     {
       "institution": "The Open University of Israel",
       "area": "Computer Science",
-      "summary": "Foundation in software engineering, algorithms, and system architecture — including hands-on Python and JavaScript coursework."
+      "summary": "Foundation in software engineering, algorithms, and system architecture, including hands-on Python and JavaScript coursework."
     }
   ],
   "military": [
     {
       "organization": "Israel Defense Forces",
-      "position": "Officer (Captain), Yahalom — Combat Engineering Unit for Special Operations",
+      "position": "Officer (Captain), Yahalom (Combat Engineering Unit for Special Operations)",
       "startDate": "2011",
       "endDate": "2016",
       "highlights": [
         "Commanded a team of 20 soldiers through complex, high-stakes operations",
-        "Founded and led a technological R&D unit — recruiting senior industry experts and driving innovation initiatives"
+        "Founded and led a technological R&D unit, recruiting senior industry experts and driving innovation initiatives"
       ]
     }
   ],
@@ -120,21 +120,21 @@
       ]
     },
     {
-      "name": "bdr-agent",
+      "name": "GTM agent",
       "url": "https://tzabari.dev/ai-outbound-engine.html",
-      "description": "AI outbound engine for a B2B startup — seven n8n workflows (120+ nodes) covering sourcing, enrichment, ICP scoring, contact discovery, personalized outreach generation, human approval, and metrics. Internal pilot under active iteration, deployed and live since April 2026.",
+      "description": "A GTM agent for a B2B startup: eight n8n workflows (140+ nodes) covering sourcing, enrichment, ICP scoring, contact discovery, personalized outreach generation, human approval, and metrics. Internal pilot under active iteration, deployed and live since April 2026.",
       "highlights": [
-        "Fixed pipeline over autonomous agent — built the agent variant too and chose the pipeline, so every step is auditable",
+        "Fixed steps over a free-running agent: built the free-running variant too and chose fixed steps, so every step is auditable",
         "LLM as a bounded component: deterministic guardrails, ICP-score safety net with audit trail, anti-hallucination source filtering, conflicts surfaced instead of silently guessed",
-        "Slack human-approval gates + corrections loop with idempotent actions — staged human-in-the-loop rollout by design",
-        "Live GTM metrics feed and dashboard — funnel, conversion, velocity, and per-unit-cost over the engine's own data",
-        "Cost instrumented per run (~$0.09 per enriched account) with per-task model routing",
+        "Slack human-approval gates + corrections loop with idempotent actions; staged human-in-the-loop rollout by design",
+        "Live GTM metrics feed and dashboard: funnel, conversion, velocity, and per-unit-cost over the agent's own data",
+        "Cost instrumented per run (~$0.12 per enriched account) with per-task model routing",
         "Built one node at a time to understand every piece"
       ],
-      "keywords": ["n8n", "OpenAI GPT", "Claude", "Slack API", "Google Sheets", "Google Drive", "Tavily", "workflow orchestration", "human-in-the-loop", "GTM engineering", "BD automation"]
+      "keywords": ["GTM agent", "AI agents", "n8n", "OpenAI GPT", "Claude", "Slack API", "Google Sheets", "Google Drive", "Tavily", "workflow orchestration", "human-in-the-loop", "GTM engineering", "BD automation"]
     },
     {
-      "name": "OpenClaw — configured for BD work",
+      "name": "OpenClaw: configured for BD work",
       "description": "Non-standard use case design over OpenClaw, an open-source multi-channel agent runtime (openclaw.ai). Configured the platform for research and enrichment support in a team-of-one BD function.",
       "url": "https://openclaw.ai",
       "highlights": [
@@ -146,6 +146,6 @@
   ],
   "meta": {
     "version": "v1.1.0",
-    "lastModified": "2026-08-11"
+    "lastModified": "2026-12-07"
   }
 }
